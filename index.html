@@ -3,6 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){var saved=null;try{saved=localStorage.getItem('uz-lang');}catch(e){}
+var langs=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'pt'];
+var want=saved||(String(langs[0]).toLowerCase().indexOf('pt')===0?'pt':'en');
+if(want==='en'){location.replace('en/'+location.hash);}})();
+</script>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0JS8WLL5LW"></script>
 <script>
@@ -16,6 +22,8 @@ gtag('config', 'G-0JS8WLL5LW');
 <meta property="og:title" content="Unimatrix Zero — Consultoria em Infraestrutura e Cloud">
 <meta property="og:description" content="Consultoria em infraestrutura e cloud — do datacenter à nuvem.">
 <meta property="og:image" content="logo.png">
+<meta property="og:locale" content="pt_BR">
+<link rel="alternate" hreflang="en" href="en/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
 <style>
@@ -30,10 +38,14 @@ a{color:#FD5F00;text-decoration:none}a:hover{color:#FF8A47}
 
 <header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; border-bottom: 1px solid #1A2A50">
 <a href="#topo" aria-label="Unimatrix Zero — início" style="display: flex; align-items: center"><img src="logo.png" alt="Unimatrix Zero" style="height: 40px; width: auto; display: block"></a>
-<nav style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px">
+<nav style="display: flex; flex-wrap: wrap; gap: 16px 28px; font-size: 15px; align-items: center">
 <a href="#servicos" style="color: #AEB8C1">Serviços</a>
 <a href="#projetos" style="color: #AEB8C1">Projetos</a>
 <a href="#trajetoria" style="color: #AEB8C1">Trajetória</a>
+<div role="group" aria-label="Idioma / Language" style="display: flex; border: 1px solid #2E4170; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em">
+<span aria-current="true" lang="pt-BR" style="padding: 10px 12px; background: #1A2A50; color: #E6EBEF">PT</span>
+<a href="en/" hreflang="en" lang="en" data-set-lang="en" aria-label="English version" style="padding: 10px 12px; color: #AEB8C1">EN</a>
+</div>
 <a href="#contato" style="color: #06122E; background: #FD5F00; padding: 10px 18px; font-weight: 600">Fale comigo</a>
 </nav>
 </header>
@@ -304,5 +316,9 @@ a{color:#FD5F00;text-decoration:none}a:hover{color:#FF8A47}
 <span>São Paulo, SP</span>
 </footer>
 </div>
+<script>
+// Remember the language the visitor picks in the PT | EN switch
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-set-lang]');if(a){try{localStorage.setItem('uz-lang',a.getAttribute('data-set-lang'));}catch(err){}}});
+</script>
 </body>
 </html>

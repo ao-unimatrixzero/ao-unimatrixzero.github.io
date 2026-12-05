@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){try{if(localStorage.getItem('uz-lang')==='pt'){location.replace('../'+location.hash);}}catch(e){}})();
+</script>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0JS8WLL5LW"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-0JS8WLL5LW');
+</script>
+<title>Unimatrix Zero — Infrastructure &amp; Cloud Consulting</title>
+<meta name="description" content="Unimatrix Zero: infrastructure and cloud consulting by André Luís de Oliveira — OCI and AWS migrations, hybrid cloud, networking and security, identity and access, backup and DR, DevOps with Terraform.">
+<meta property="og:title" content="Unimatrix Zero — Infrastructure &amp; Cloud Consulting">
+<meta property="og:description" content="Infrastructure and cloud consulting — from the datacenter to the cloud.">
+<meta property="og:image" content="../logo.png">
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="pt-BR" href="../">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#06122E}
+a{color:#FD5F00;text-decoration:none}a:hover{color:#FF8A47}
+.mono{font-family:'JetBrains Mono',monospace;letter-spacing:.06em;text-transform:uppercase;font-size:12px}
+</style>
+<style>html{scroll-behavior:smooth}img{max-width:100%}</style>
+</head>
+<body>
+<div style="background: #06122E; color: #E6EBEF; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+
+<header style="max-width: 1200px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; border-bottom: 1px solid #1A2A50">
+<a href="#top" aria-label="Unimatrix Zero — home" style="display: flex; align-items: center"><img src="../logo.png" alt="Unimatrix Zero" style="height: 40px; width: auto; display: block"></a>
+<nav style="display: flex; flex-wrap: wrap; gap: 16px 28px; font-size: 15px; align-items: center">
+<a href="#services" style="color: #AEB8C1">Services</a>
+<a href="#projects" style="color: #AEB8C1">Projects</a>
+<a href="#background" style="color: #AEB8C1">Background</a>
+<div role="group" aria-label="Language / Idioma" style="display: flex; border: 1px solid #2E4170; font-family: 'JetBrains Mono', monospace; font-size: 13px; letter-spacing: .06em">
+<a href="../" hreflang="pt-BR" lang="pt-BR" data-set-lang="pt" aria-label="Versão em português" style="padding: 10px 12px; color: #AEB8C1">PT</a>
+<span aria-current="true" lang="en" style="padding: 10px 12px; background: #1A2A50; color: #E6EBEF">EN</span>
+</div>
+<a href="#contact" style="color: #06122E; background: #FD5F00; padding: 10px 18px; font-weight: 600">Get in touch</a>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 112px 32px 96px">
+<p class="mono" style="color: #FD5F00; margin: 0 0 24px">INFRASTRUCTURE &amp; CLOUD CONSULTING · SÃO PAULO, BRAZIL</p>
+<h1 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(40px, 6vw, 76px); line-height: 1.05; letter-spacing: -.02em; margin: 0; max-width: 980px">Infrastructure that keeps the business running — from the datacenter to the cloud.</h1>
+<p style="font-size: 20px; color: #AEB8C1; max-width: 720px; margin: 32px 0 0">Unimatrix Zero is the consultancy of André Luís de Oliveira, who has spent nearly three decades designing, migrating and running mission-critical environments at companies such as Coteminas and Toshiba. Planning, delivery and operations — with the same care.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px; margin-top: 40px">
+<a href="#contact" style="background: #FD5F00; color: #06122E; padding: 14px 24px; font-weight: 600">Book a call</a>
+<a href="#projects" style="border: 1px solid #2E4170; color: #E6EBEF; padding: 14px 24px; font-weight: 500">See projects</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1px; background: #1A2A50; border: 1px solid #1A2A50; margin-top: 88px">
+<div style="background: #06122E; padding: 28px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600">29 years</div><div style="color: #8C98A3; font-size: 14px">at Coteminas and AMMO Varejo, from IT support to senior cloud engineering</div></div>
+<div style="background: #06122E; padding: 28px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600">100%</div><div style="color: #8C98A3; font-size: 14px">of the on-premises datacenter migrated to Oracle Cloud (OCI)</div></div>
+<div style="background: #06122E; padding: 28px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600">OCI · AWS</div><div style="color: #8C98A3; font-size: 14px">public and hybrid cloud, infrastructure as code</div></div>
+<div style="background: #06122E; padding: 28px"><div style="font-family: 'Space Grotesk', sans-serif; font-size: 44px; font-weight: 600">PT · EN</div><div style="color: #8C98A3; font-size: 14px">service in Portuguese and English</div></div>
+</div>
+</section>
+
+<section id="services" style="border-top: 1px solid #1A2A50">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<p class="mono" style="color: #FD5F00; margin: 0 0 16px">01 · Consulting</p>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; margin: 0 0 56px; max-width: 760px">What Unimatrix Zero delivers</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">01</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">Cloud migration</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Assessment, planning and execution of the move from on-premises datacenters to OCI or AWS, with a controlled cutover and minimal disruption to operations.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">02</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">Hybrid architecture &amp; networking</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Connecting cloud and on-premises environments: MPLS, VPN, firewalls, DNS and segmentation designed for security and performance.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">03</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">Identity &amp; access</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Active Directory, Okta, SSO and two-factor authentication — who can access what, with full traceability and less friction for users.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">04</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">Backup, DR &amp; business continuity</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Backup policies, disaster recovery plans and regular testing, so the business keeps running when something fails.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">05</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">DevOps &amp; infrastructure as code</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Reproducible Terraform environments for digital products and startups, with predictable costs and security from the first deploy.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">06</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">Monitoring &amp; observability</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Zabbix and Grafana to track availability, capacity and incidents before users notice.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">07</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">Collaboration &amp; virtualization</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Email migrations to Google Workspace, Windows Server, and application delivery with Citrix and GO-Global.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #FD5F00">08</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 21px; font-weight: 600; margin: 0">IT management &amp; governance</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Vendors, contracts and SLAs, KPIs, critical incident management and modernization roadmaps — a management perspective, not just hands-on delivery.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="projects" style="border-top: 1px solid #1A2A50; background: #081634">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px">
+<p class="mono" style="color: #FD5F00; margin: 0 0 16px">02 · Projects</p>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; margin: 0 0 56px">Where this work has made a difference</h2>
+
+<div style="border: 1px solid #8A3D10; background: #06122E; display: flex; flex-wrap: wrap">
+<div style="flex: 999 1 520px; min-width: 0; padding: 48px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center"><span class="mono" style="background: #FD5F00; color: #06122E; padding: 4px 10px">Featured</span><span class="mono" style="color: #8C98A3">Healthcare &amp; aesthetics · AWS · In rollout</span></div>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 40px; font-weight: 600; margin: 0; line-height: 1.1">Veccia</h3>
+<p style="margin: 0; font-size: 18px; color: #C9D1D8">An iOS and Android app that helps dermatology and aesthetics clinics manage patient records and before-and-after photos of their procedures.</p>
+<p style="margin: 0; color: #AEB8C1">Unimatrix Zero owns the product’s entire infrastructure, working as DevOps alongside the development team. The challenge: storing a large volume of sensitive images with high availability and reliability from day one, at a cost the business can sustain.</p>
+</div>
+<div style="flex: 1 1 340px; min-width: 0; padding: 48px; border-left: 1px solid #1A2A50; display: flex; flex-direction: column; gap: 20px">
+<span class="mono" style="color: #8C98A3">What we designed</span>
+
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FD5F00" stroke-width="1.6" style="flex: none; margin-top: 4px" aria-hidden="true"><path d="M3 9.5l4 4 8-9"></path></svg>
+<span style="font-size: 15px; color: #C9D1D8">AWS infrastructure defined entirely in Terraform</span>
+</div>
+
+
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FD5F00" stroke-width="1.6" style="flex: none; margin-top: 4px" aria-hidden="true"><path d="M3 9.5l4 4 8-9"></path></svg>
+<span style="font-size: 15px; color: #C9D1D8">Tenant isolation: no clinic can access another clinic’s patients</span>
+</div>
+
+
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FD5F00" stroke-width="1.6" style="flex: none; margin-top: 4px" aria-hidden="true"><path d="M3 9.5l4 4 8-9"></path></svg>
+<span style="font-size: 15px; color: #C9D1D8">Photo storage protected against leaks, with encryption and controlled access</span>
+</div>
+
+
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FD5F00" stroke-width="1.6" style="flex: none; margin-top: 4px" aria-hidden="true"><path d="M3 9.5l4 4 8-9"></path></svg>
+<span style="font-size: 15px; color: #C9D1D8">Environment aligned with a security framework</span>
+</div>
+
+
+<div style="display: flex; gap: 14px; align-items: flex-start">
+<svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#FD5F00" stroke-width="1.6" style="flex: none; margin-top: 4px" aria-hidden="true"><path d="M3 9.5l4 4 8-9"></path></svg>
+<span style="font-size: 15px; color: #C9D1D8">Architecture and cost estimates presented to leadership in business terms</span>
+</div>
+
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin-top: 24px">
+
+<div style="border: 1px solid #1A2A50; background: #06122E; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #8C98A3">Coteminas · OCI</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0; line-height: 1.25">Full datacenter migration to Oracle Cloud</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Hybrid architecture, MPLS/VPN networking, firewalls, 2FA, DNS, AD, and monitoring with Zabbix and Grafana.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #06122E; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #8C98A3">Coteminas · Collaboration</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0; line-height: 1.25">From Exchange to Google Workspace</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Migration of corporate email from Exchange 2010 to Google Workspace.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #06122E; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #8C98A3">Coteminas · Merger</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0; line-height: 1.25">Integration with Springs Industries</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">Unified Active Directory and Exchange across both companies after the merger.</p>
+</div>
+
+
+<div style="border: 1px solid #1A2A50; background: #06122E; padding: 28px; display: flex; flex-direction: column; gap: 10px">
+<span class="mono" style="color: #8C98A3">Coteminas · ERP</span>
+<h3 style="font-family: 'Space Grotesk', sans-serif; font-size: 20px; font-weight: 600; margin: 0; line-height: 1.25">Citrix XenApp for TOTVS ERP</h3>
+<p style="margin: 0; color: #AEB8C1; font-size: 15px">ERP delivered through Citrix, giving every site centralized access.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="background" style="border-top: 1px solid #1A2A50">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 999 1 560px; min-width: 0">
+<p class="mono" style="color: #FD5F00; margin: 0 0 16px">03 · Background</p>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(30px, 4vw, 44px); line-height: 1.15; margin: 0 0 40px">The person behind Unimatrix Zero</h2>
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-top: 1px solid #1A2A50">
+<span class="mono" style="color: #FD5F00; width: 150px; flex: none; padding-top: 4px">2026 — present</span>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Infrastructure Manager</div>
+<div style="color: #8C98A3; font-size: 14px; margin-bottom: 6px">ammo.varejo</div>
+<div style="color: #AEB8C1; font-size: 15px">Leads the networking, servers, cloud and support team; SLAs, KPIs, continuity and security supporting stores, e-commerce and logistics.</div>
+</div>
+</div>
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-top: 1px solid #1A2A50">
+<span class="mono" style="color: #FD5F00; width: 150px; flex: none; padding-top: 4px">2022 — present</span>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Senior Cloud &amp; Infrastructure Engineer</div>
+<div style="color: #8C98A3; font-size: 14px; margin-bottom: 6px">Coteminas</div>
+<div style="color: #AEB8C1; font-size: 15px">Led the migration of the on-premises datacenter to OCI and the company’s hybrid architecture.</div>
+</div>
+</div>
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-top: 1px solid #1A2A50">
+<span class="mono" style="color: #FD5F00; width: 150px; flex: none; padding-top: 4px">2011 — 2022</span>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Senior Support / Infrastructure Analyst</div>
+<div style="color: #8C98A3; font-size: 14px; margin-bottom: 6px">Coteminas</div>
+<div style="color: #AEB8C1; font-size: 15px">Post-merger integration with Springs, AD and Exchange migrations, Citrix for TOTVS.</div>
+</div>
+</div>
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-top: 1px solid #1A2A50">
+<span class="mono" style="color: #FD5F00; width: 150px; flex: none; padding-top: 4px">1998 — 2011</span>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Support Analyst</div>
+<div style="color: #8C98A3; font-size: 14px; margin-bottom: 6px">Coteminas</div>
+<div style="color: #AEB8C1; font-size: 15px">IT support, workstations and Windows network infrastructure.</div>
+</div>
+</div>
+
+
+<div style="display: flex; flex-wrap: wrap; gap: 8px 32px; padding: 22px 0; border-top: 1px solid #1A2A50">
+<span class="mono" style="color: #FD5F00; width: 150px; flex: none; padding-top: 4px">1996 — 1998</span>
+<div style="flex: 1 1 320px; min-width: 0">
+<div style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600">Early career</div>
+<div style="color: #8C98A3; font-size: 14px; margin-bottom: 6px">Grupo Unipar · Toshiba do Brasil</div>
+<div style="color: #AEB8C1; font-size: 15px">Windows NT, HP-UX, Exchange 5.5, Magnus ERP and Visual Basic development.</div>
+</div>
+</div>
+
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 32px">
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px">
+<span class="mono" style="color: #8C98A3">Education</span>
+<p style="margin: 14px 0 0; font-size: 15px"><strong style="font-weight: 600">Postgraduate degree in IT Management</strong><br><span style="color: #8C98A3">UNINTER · 2025</span></p>
+<p style="margin: 14px 0 0; font-size: 15px"><strong style="font-weight: 600">Postgraduate studies in Network Infrastructure, Databases and Webmastering</strong><br><span style="color: #8C98A3">Anhembi Morumbi · 2001–2002</span></p>
+<p style="margin: 14px 0 0; font-size: 15px"><strong style="font-weight: 600">Bachelor’s degree in Mathematics and Computer Science</strong><br><span style="color: #8C98A3">Fundação Santo André · 1996–1999</span></p>
+</div>
+<div style="border: 1px solid #1A2A50; background: #0B1A3D; padding: 28px">
+<span class="mono" style="color: #8C98A3">Core stack</span>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px">
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">OCI</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">AWS</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Terraform</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Okta</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Active Directory</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Windows Server</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">MPLS / VPN</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Firewalls</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Zabbix</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Grafana</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Citrix</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">GO-Global</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">Google Workspace</span>
+<span style="border: 1px solid #2E4170; padding: 4px 10px; font-size: 13px; color: #C9D1D8">SQL</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="contact" style="border-top: 1px solid #1A2A50; background: #FD5F00; color: #06122E">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 48px; justify-content: space-between; align-items: flex-end">
+<div style="flex: 1 1 520px; min-width: 0">
+<p class="mono" style="margin: 0 0 16px; color: #06122E">04 · Contact</p>
+<h2 style="font-family: 'Space Grotesk', sans-serif; font-weight: 600; font-size: clamp(32px, 4.5vw, 52px); line-height: 1.1; margin: 0">Let’s talk about your infrastructure.</h2>
+<p style="font-size: 18px; margin: 20px 0 0; max-width: 560px; color: #06122E">Remote and on-site engagements from São Paulo, Brazil — available to travel.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 12px; flex: 0 1 380px; min-width: 0">
+<a href="mailto:contato@unimatrixzero.com.br" style="background: #06122E; color: #E6EBEF; padding: 16px 20px; font-weight: 500">contato@unimatrixzero.com.br</a>
+<a href="https://linkedin.com/in/andreluis77x" style="border: 1.5px solid #06122E; color: #06122E; padding: 16px 20px; font-weight: 500">linkedin.com/in/andreluis77x</a>
+</div>
+</div>
+</section>
+
+<footer style="max-width: 1200px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; color: #8C98A3; font-size: 13px">
+<img src="../logo.png" alt="Unimatrix Zero" style="height: 22px; width: auto; display: block"><span>© 2026 Unimatrix Zero · André Luís de Oliveira</span>
+<span>São Paulo, Brazil</span>
+</footer>
+</div>
+<script>
+// Remember the language the visitor picks in the PT | EN switch
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-set-lang]');if(a){try{localStorage.setItem('uz-lang',a.getAttribute('data-set-lang'));}catch(err){}}});
+</script>
+</body>
+</html>
