@@ -7,7 +7,8 @@
 (function(){var saved=null;try{saved=localStorage.getItem('uz-lang');}catch(e){}
 var langs=navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||'pt'];
 var want=saved||(String(langs[0]).toLowerCase().indexOf('pt')===0?'pt':'en');
-if(want==='en'){location.replace('en/'+location.hash);}})();
+var bot=/bot|crawl|spider|slurp|lighthouse|facebookexternalhit|linkedin|whatsapp/i.test(navigator.userAgent);
+if(want==='en'&&!bot){location.replace('en/'+location.hash);}})();
 </script>
 <!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0JS8WLL5LW"></script>
@@ -22,15 +23,18 @@ gtag('config', 'G-0JS8WLL5LW');
 <meta property="og:title" content="Unimatrix Zero — Consultoria em Infraestrutura e Cloud">
 <meta property="og:description" content="Consultoria em infraestrutura e cloud — do datacenter à nuvem.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.unimatrixzero.com.br/">
-<meta property="og:image" content="https://www.unimatrixzero.com.br/og-image.png">
+<meta property="og:url" content="https://unimatrixzero.com.br/">
+<meta property="og:image" content="https://unimatrixzero.com.br/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Unimatrix Zero">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://www.unimatrixzero.com.br/og-image.png">
+<meta name="twitter:image" content="https://unimatrixzero.com.br/og-image.png">
 <meta property="og:locale" content="pt_BR">
-<link rel="alternate" hreflang="en" href="en/">
+<link rel="canonical" href="https://unimatrixzero.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://unimatrixzero.com.br/">
+<link rel="alternate" hreflang="en" href="https://unimatrixzero.com.br/en/">
+<link rel="alternate" hreflang="x-default" href="https://unimatrixzero.com.br/">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,800&amp;family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
